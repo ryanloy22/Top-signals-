@@ -1,27 +1,29 @@
 {
-  "generated_at": "2026-12-28T22:22:19.921918+00:00",
+  "generated_at": "2026-12-29T04:21:24.750887+00:00",
   "scanner_version": "5.2",
   "session": {
     "prime": false,
-    "in_range": true,
+    "in_range": false,
     "session": "STANDARD",
-    "hour_denver": 15.3,
-    "time_denver": "03:18 PM MT"
+    "hour_denver": 21.3,
+    "time_denver": "09:16 PM MT"
   },
   "market_sentiment": {
     "bias": "RISK-OFF",
     "icon": "\ud83d\udd34",
-    "fear_greed_score": 13,
+    "fear_greed_score": 12,
     "fear_greed_label": "Extreme Fear",
     "vix": 15.43,
     "vix_level": "moderate",
     "macro_note": "\u26a0\ufe0f US-Iran tensions active. Oil elevated. Verify news before entering."
   },
-  "btc_trend": "bullish",
+  "btc_trend": "neutral",
   "economic_events": {
-    "has_event": false,
-    "flags": [],
-    "note": null
+    "has_event": true,
+    "flags": [
+      "\ud83d\udccb Pre-market \u2014 lower liquidity, wider spreads."
+    ],
+    "note": "\ud83d\udccb Pre-market \u2014 lower liquidity, wider spreads."
   },
   "sector_rotation": {
     "rankings": [
@@ -115,7 +117,7 @@
     ],
     "top_sector": "Energy",
     "bot_sector": "Technology",
-    "updated_at": "2026-12-28T22:18:19.606456+00:00"
+    "updated_at": "2026-12-29T04:16:02.920943+00:00"
   },
   "account_info": {
     "crypto": "$23,000 @ 5x",
@@ -128,67 +130,67 @@
   "ema_crossovers": 0,
   "top_scalps": [
     {
-      "ticker": "LINK-USD",
+      "ticker": "AAVE-USD",
       "type": "crypto",
       "sector": "\u2014",
       "signal_type": "MOMENTUM \ud83d\udcc8",
       "trade_type": "\u26a1 Crypto Scalp (1H)",
-      "price": 7.436,
-      "direction": "SHORT",
-      "score": 10,
+      "price": 97.199997,
+      "direction": "LONG",
+      "score": 11,
       "rr_ratio": 5.0,
-      "entry": 7.436,
-      "stop_loss": 7.526643,
-      "target1": 7.2547,
-      "target2": 7.1187,
-      "target3": 6.9828,
+      "entry": 97.199997,
+      "stop_loss": 95.200002,
+      "target1": 101.2,
+      "target2": 104.2,
+      "target3": 107.2,
       "gap_fill": null,
-      "risk_per_unit": 0.090643,
-      "atr": 0.060429,
-      "vwap": 7.445973826031317,
-      "vwap_bias": "below",
-      "rsi": 30.09,
+      "risk_per_unit": 1.999995,
+      "atr": 1.33333,
+      "vwap": 95.77259248159454,
+      "vwap_bias": "above",
+      "rsi": 66.04,
       "rsi_divergence": {
         "bullish": false,
         "bearish": false
       },
-      "rvol": 0.11,
-      "vol_ratio": 0.11,
-      "candle_pct": 0.05,
+      "rvol": 0.52,
+      "vol_ratio": 0.52,
+      "candle_pct": 1.08,
       "vol_spike": false,
-      "bb_squeeze": true,
+      "bb_squeeze": false,
       "ema_cross": false,
       "macd_signal": "bull",
       "stochrsi_k": 0.0,
-      "mtf_bias": "bearish",
+      "mtf_bias": "bullish",
       "mtf_confirmed": true,
       "daily_trend": "bearish",
       "funding_rate": null,
-      "btc_trend": "bullish",
+      "btc_trend": "neutral",
       "session": "STANDARD",
       "penalty_notes": [
-        "ADX:36.1"
+        "ADX:33.0"
       ],
       "sr_levels": {},
       "has_earnings": false,
       "green_lights": {
-        "signal": "bearish",
-        "smoothed": 7.5681,
-        "slope": -0.010281,
-        "strength": 0.010281
+        "signal": "bullish",
+        "smoothed": 93.8286,
+        "slope": 0.153125,
+        "strength": 0.153125
       },
       "position": {
-        "units": 5258.2034,
-        "dollar_risk": 95.32,
-        "pos_value": 39100.0,
+        "units": 1150.003,
+        "dollar_risk": 460.0,
+        "pos_value": 22356.06,
         "account": "crypto",
         "leverage": 5,
-        "atr_scale": 1.1,
-        "atr_pct": 0.813
+        "atr_scale": 1.0,
+        "atr_pct": 1.372
       },
       "timeframe": "1h",
       "regime": "trend",
-      "adx": 36.1,
+      "adx": 33.0,
       "news_sentiment": {
         "score": 0,
         "adj": 0,
@@ -201,83 +203,7 @@
         "count": 5
       },
       "high_conviction": false,
-      "scanned_at": "2026-12-28T22:22:10.498420+00:00"
-    },
-    {
-      "ticker": "BTC-USD",
-      "type": "crypto",
-      "sector": "\u2014",
-      "signal_type": "MOMENTUM \ud83d\udcc8",
-      "trade_type": "\u26a1 Crypto Scalp (1H)",
-      "price": 48537.5,
-      "direction": "SHORT",
-      "score": 9,
-      "rr_ratio": 5.0,
-      "entry": 48537.5,
-      "stop_loss": 49016.309384,
-      "target1": 47579.8812,
-      "target2": 46861.6672,
-      "target3": 46143.4531,
-      "gap_fill": null,
-      "risk_per_unit": 478.809384,
-      "atr": 319.206256,
-      "vwap": 48547.32281868884,
-      "vwap_bias": "below",
-      "rsi": 45.7,
-      "rsi_divergence": {
-        "bullish": false,
-        "bearish": false
-      },
-      "rvol": 0.3,
-      "vol_ratio": 0.3,
-      "candle_pct": 0.11,
-      "vol_spike": false,
-      "bb_squeeze": true,
-      "ema_cross": false,
-      "macd_signal": "bull",
-      "stochrsi_k": 0.0,
-      "mtf_bias": "bearish",
-      "mtf_confirmed": true,
-      "daily_trend": "bearish",
-      "funding_rate": null,
-      "btc_trend": "bullish",
-      "session": "STANDARD",
-      "penalty_notes": [
-        "ADX:21.7"
-      ],
-      "sr_levels": {},
-      "has_earnings": false,
-      "green_lights": {
-        "signal": "bearish",
-        "smoothed": 48730.7549,
-        "slope": -21.243987,
-        "strength": 21.243987
-      },
-      "position": {
-        "units": 0.8056,
-        "dollar_risk": 77.14,
-        "pos_value": 39100.0,
-        "account": "crypto",
-        "leverage": 5,
-        "atr_scale": 1.1,
-        "atr_pct": 0.658
-      },
-      "timeframe": "1h",
-      "regime": "transition",
-      "adx": 21.7,
-      "news_sentiment": {
-        "score": 0,
-        "adj": 0,
-        "label": "neutral",
-        "headlines": [
-          "",
-          "",
-          ""
-        ],
-        "count": 5
-      },
-      "high_conviction": false,
-      "scanned_at": "2026-12-28T22:22:02.379669+00:00"
+      "scanned_at": "2026-12-29T04:21:18.321833+00:00"
     },
     {
       "ticker": "ETH-USD",
@@ -285,138 +211,215 @@
       "sector": "\u2014",
       "signal_type": "MOMENTUM \ud83d\udcc8",
       "trade_type": "\u26a1 Crypto Scalp (1H)",
-      "price": 1555.26001,
-      "direction": "SHORT",
+      "price": 1580.609985,
+      "direction": "LONG",
       "score": 9,
       "rr_ratio": 5.0,
-      "entry": 1555.26001,
-      "stop_loss": 1571.906899,
-      "target1": 1521.9662,
-      "target2": 1496.9959,
-      "target3": 1472.0256,
+      "entry": 1580.609985,
+      "stop_loss": 1562.55618,
+      "target1": 1616.7176,
+      "target2": 1643.7983,
+      "target3": 1670.879,
       "gap_fill": null,
-      "risk_per_unit": 16.646889,
-      "atr": 11.097926,
-      "vwap": 1549.3048629356856,
+      "risk_per_unit": 18.053806,
+      "atr": 12.035871,
+      "vwap": 1568.4341655348167,
       "vwap_bias": "above",
-      "rsi": 51.62,
+      "rsi": 64.46,
+      "rsi_divergence": {
+        "bullish": false,
+        "bearish": false
+      },
+      "rvol": 1.38,
+      "vol_ratio": 1.38,
+      "candle_pct": 0.04,
+      "vol_spike": false,
+      "bb_squeeze": false,
+      "ema_cross": false,
+      "macd_signal": "bull",
+      "stochrsi_k": 0.0,
+      "mtf_bias": "bullish",
+      "mtf_confirmed": true,
+      "daily_trend": "bearish",
+      "funding_rate": null,
+      "btc_trend": "neutral",
+      "session": "STANDARD",
+      "penalty_notes": [
+        "ADX:28.5"
+      ],
+      "sr_levels": {},
+      "has_earnings": false,
+      "green_lights": {
+        "signal": "bullish",
+        "smoothed": 1558.2976,
+        "slope": 0.784072,
+        "strength": 0.784072
+      },
+      "position": {
+        "units": 24.7373,
+        "dollar_risk": 89.32,
+        "pos_value": 39100.0,
+        "account": "crypto",
+        "leverage": 5,
+        "atr_scale": 1.1,
+        "atr_pct": 0.761
+      },
+      "timeframe": "1h",
+      "regime": "trend",
+      "adx": 28.5,
+      "news_sentiment": {
+        "score": 0,
+        "adj": 0,
+        "label": "neutral",
+        "headlines": [
+          "",
+          "",
+          ""
+        ],
+        "count": 5
+      },
+      "high_conviction": false,
+      "scanned_at": "2026-12-29T04:21:02.997303+00:00"
+    },
+    {
+      "ticker": "UNI7083-USD",
+      "type": "crypto",
+      "sector": "\u2014",
+      "signal_type": "MOMENTUM \ud83d\udcc8",
+      "trade_type": "\u26a1 Crypto Scalp (1H)",
+      "price": 4.7905,
+      "direction": "LONG",
+      "score": 9,
+      "rr_ratio": 5.0,
+      "entry": 4.7905,
+      "stop_loss": 4.680928,
+      "target1": 5.0096,
+      "target2": 5.174,
+      "target3": 5.3384,
+      "gap_fill": null,
+      "risk_per_unit": 0.109573,
+      "atr": 0.073048,
+      "vwap": 4.685077779090643,
+      "vwap_bias": "above",
+      "rsi": 71.26,
+      "rsi_divergence": {
+        "bullish": false,
+        "bearish": false
+      },
+      "rvol": 0.96,
+      "vol_ratio": 0.96,
+      "candle_pct": 0.74,
+      "vol_spike": false,
+      "bb_squeeze": false,
+      "ema_cross": false,
+      "macd_signal": "bull",
+      "stochrsi_k": 0.0,
+      "mtf_bias": "bullish",
+      "mtf_confirmed": true,
+      "daily_trend": "bearish",
+      "funding_rate": null,
+      "btc_trend": "neutral",
+      "session": "STANDARD",
+      "penalty_notes": [
+        "ADX:30.4"
+      ],
+      "sr_levels": {},
+      "has_earnings": false,
+      "green_lights": {
+        "signal": "bullish",
+        "smoothed": 4.5306,
+        "slope": 0.011533,
+        "strength": 0.011533
+      },
+      "position": {
+        "units": 20990.6442,
+        "dollar_risk": 460.0,
+        "pos_value": 20111.14,
+        "account": "crypto",
+        "leverage": 5,
+        "atr_scale": 1.0,
+        "atr_pct": 1.525
+      },
+      "timeframe": "1h",
+      "regime": "trend",
+      "adx": 30.4,
+      "news_sentiment": {
+        "score": 0,
+        "adj": 0,
+        "label": "neutral",
+        "headlines": [
+          "",
+          "",
+          ""
+        ],
+        "count": 5
+      },
+      "high_conviction": false,
+      "scanned_at": "2026-12-29T04:21:17.009369+00:00"
+    },
+    {
+      "ticker": "BNB-USD",
+      "type": "crypto",
+      "sector": "\u2014",
+      "signal_type": "MOMENTUM \ud83d\udcc8",
+      "trade_type": "\u26a1 Crypto Scalp (1H)",
+      "price": 463.929993,
+      "direction": "LONG",
+      "score": 6,
+      "rr_ratio": 5.0,
+      "entry": 463.929993,
+      "stop_loss": 459.953449,
+      "target1": 471.8831,
+      "target2": 477.8479,
+      "target3": 483.8127,
+      "gap_fill": null,
+      "risk_per_unit": 3.976544,
+      "atr": 2.651029,
+      "vwap": 460.4695442982994,
+      "vwap_bias": "above",
+      "rsi": 61.65,
       "rsi_divergence": {
         "bullish": false,
         "bearish": false
       },
       "rvol": 0.64,
       "vol_ratio": 0.64,
-      "candle_pct": 0.12,
+      "candle_pct": 0.13,
       "vol_spike": false,
       "bb_squeeze": true,
       "ema_cross": false,
       "macd_signal": "bull",
       "stochrsi_k": 0.0,
       "mtf_bias": "bearish",
-      "mtf_confirmed": true,
+      "mtf_confirmed": false,
       "daily_trend": "bearish",
       "funding_rate": null,
-      "btc_trend": "bullish",
+      "btc_trend": "neutral",
       "session": "STANDARD",
       "penalty_notes": [
-        "ADX:27.3"
+        "ADX:23.2",
+        "CounterTrend(bearish) -3"
       ],
       "sr_levels": {},
       "has_earnings": false,
       "green_lights": {
-        "signal": "bearish",
-        "smoothed": 1555.6812,
-        "slope": -0.546694,
-        "strength": 0.546694
+        "signal": "bullish",
+        "smoothed": 460.439,
+        "slope": 0.095458,
+        "strength": 0.095458
       },
       "position": {
-        "units": 25.1405,
-        "dollar_risk": 83.7,
+        "units": 84.28,
+        "dollar_risk": 67.03,
         "pos_value": 39100.0,
         "account": "crypto",
         "leverage": 5,
         "atr_scale": 1.1,
-        "atr_pct": 0.714
-      },
-      "timeframe": "1h",
-      "regime": "trend",
-      "adx": 27.3,
-      "news_sentiment": {
-        "score": 0,
-        "adj": 0,
-        "label": "neutral",
-        "headlines": [
-          "",
-          "",
-          ""
-        ],
-        "count": 5
-      },
-      "high_conviction": false,
-      "scanned_at": "2026-12-28T22:22:03.394652+00:00"
-    },
-    {
-      "ticker": "SOL-USD",
-      "type": "crypto",
-      "sector": "\u2014",
-      "signal_type": "MOMENTUM \ud83d\udcc8",
-      "trade_type": "\u26a1 Crypto Scalp (1H)",
-      "price": 59.240002,
-      "direction": "SHORT",
-      "score": 8,
-      "rr_ratio": 5.0,
-      "entry": 59.240002,
-      "stop_loss": 59.912257,
-      "target1": 57.8955,
-      "target2": 56.8871,
-      "target3": 55.8787,
-      "gap_fill": null,
-      "risk_per_unit": 0.672255,
-      "atr": 0.44817,
-      "vwap": 59.03793371666081,
-      "vwap_bias": "above",
-      "rsi": 49.82,
-      "rsi_divergence": {
-        "bullish": false,
-        "bearish": false
-      },
-      "rvol": 0.05,
-      "vol_ratio": 0.05,
-      "candle_pct": 0.14,
-      "vol_spike": false,
-      "bb_squeeze": true,
-      "ema_cross": false,
-      "macd_signal": "bull",
-      "stochrsi_k": 0.0,
-      "mtf_bias": "bearish",
-      "mtf_confirmed": true,
-      "daily_trend": "bearish",
-      "funding_rate": null,
-      "btc_trend": "bullish",
-      "session": "STANDARD",
-      "penalty_notes": [
-        "ADX:22.0"
-      ],
-      "sr_levels": {},
-      "has_earnings": false,
-      "green_lights": {
-        "signal": "bearish",
-        "smoothed": 59.3007,
-        "slope": -0.017563,
-        "strength": 0.017563
-      },
-      "position": {
-        "units": 660.027,
-        "dollar_risk": 88.74,
-        "pos_value": 39100.0,
-        "account": "crypto",
-        "leverage": 5,
-        "atr_scale": 1.1,
-        "atr_pct": 0.757
+        "atr_pct": 0.571
       },
       "timeframe": "1h",
       "regime": "transition",
-      "adx": 22.0,
+      "adx": 23.2,
       "news_sentiment": {
         "score": 0,
         "adj": 0,
@@ -429,70 +432,71 @@
         "count": 5
       },
       "high_conviction": false,
-      "scanned_at": "2026-12-28T22:22:04.358213+00:00"
+      "scanned_at": "2026-12-29T04:21:06.008890+00:00"
     },
     {
-      "ticker": "XRP-USD",
+      "ticker": "LINK-USD",
       "type": "crypto",
       "sector": "\u2014",
       "signal_type": "MOMENTUM \ud83d\udcc8",
       "trade_type": "\u26a1 Crypto Scalp (1H)",
-      "price": 0.7655,
-      "direction": "SHORT",
-      "score": 7,
+      "price": 7.72,
+      "direction": "LONG",
+      "score": 6,
       "rr_ratio": 5.0,
-      "entry": 0.7655,
-      "stop_loss": 0.77354,
-      "target1": 0.7494,
-      "target2": 0.7374,
-      "target3": 0.7253,
+      "entry": 7.72,
+      "stop_loss": 7.603947,
+      "target1": 7.9521,
+      "target2": 8.1262,
+      "target3": 8.3003,
       "gap_fill": null,
-      "risk_per_unit": 0.00804,
-      "atr": 0.00536,
-      "vwap": 0.7627029225917746,
+      "risk_per_unit": 0.116053,
+      "atr": 0.077369,
+      "vwap": 7.557437528626622,
       "vwap_bias": "above",
-      "rsi": 35.52,
+      "rsi": 65.62,
       "rsi_divergence": {
         "bullish": false,
         "bearish": false
       },
-      "rvol": 0.08,
-      "vol_ratio": 0.08,
-      "candle_pct": 0.14,
+      "rvol": 1.36,
+      "vol_ratio": 1.36,
+      "candle_pct": 0.0,
       "vol_spike": false,
-      "bb_squeeze": true,
+      "bb_squeeze": false,
       "ema_cross": false,
       "macd_signal": "bull",
       "stochrsi_k": 0.0,
       "mtf_bias": "bearish",
-      "mtf_confirmed": true,
+      "mtf_confirmed": false,
       "daily_trend": "bearish",
       "funding_rate": null,
-      "btc_trend": "bullish",
+      "btc_trend": "neutral",
       "session": "STANDARD",
       "penalty_notes": [
-        "ADX:51.7"
+        "ADX:31.7",
+        "CounterTrend(bearish) -3"
       ],
       "sr_levels": {},
       "has_earnings": false,
       "green_lights": {
-        "signal": "bearish",
-        "smoothed": 0.7757,
-        "slope": -0.000912,
-        "strength": 0.000912
+        "signal": "bullish",
+        "smoothed": 7.5604,
+        "slope": 0.004112,
+        "strength": 0.004112
       },
       "position": {
-        "units": 51077.7264,
-        "dollar_risk": 82.13,
-        "pos_value": 39100.0,
+        "units": 19818.5504,
+        "dollar_risk": 460.0,
+        "pos_value": 30599.84,
         "account": "crypto",
         "leverage": 5,
-        "atr_scale": 1.1,
-        "atr_pct": 0.7
+        "atr_scale": 1.0,
+        "atr_pct": 1.002
       },
       "timeframe": "1h",
       "regime": "trend",
-      "adx": 51.7,
+      "adx": 31.7,
       "news_sentiment": {
         "score": 0,
         "adj": 0,
@@ -505,7 +509,7 @@
         "count": 5
       },
       "high_conviction": false,
-      "scanned_at": "2026-12-28T22:22:06.301248+00:00"
+      "scanned_at": "2026-12-29T04:21:12.107284+00:00"
     }
   ],
   "top_swings": [
@@ -520,14 +524,14 @@
       "score": 13,
       "rr_ratio": 5.0,
       "entry": 204.339996,
-      "stop_loss": 196.98324,
-      "target1": 219.0535,
-      "target2": 230.0886,
-      "target3": 241.1238,
+      "stop_loss": 196.983952,
+      "target1": 219.0521,
+      "target2": 230.0861,
+      "target3": 241.1202,
       "gap_fill": null,
-      "risk_per_unit": 7.356757,
-      "atr": 3.678378,
-      "vwap": 194.76763248070904,
+      "risk_per_unit": 7.356044,
+      "atr": 3.678022,
+      "vwap": 194.76768530975556,
       "vwap_bias": "above",
       "rsi": 73.68,
       "rsi_divergence": {
@@ -584,7 +588,7 @@
         "count": 5
       },
       "high_conviction": true,
-      "scanned_at": "2026-12-28T22:20:57.100958+00:00"
+      "scanned_at": "2026-12-29T04:19:35.348183+00:00"
     },
     {
       "ticker": "VKTX",
@@ -612,7 +616,7 @@
       },
       "risk_per_unit": 1.806004,
       "atr": 2.503346,
-      "vwap": 34.828731264966606,
+      "vwap": 34.828601629476516,
       "vwap_bias": "below",
       "rsi": 40.93,
       "rsi_divergence": {
@@ -666,7 +670,7 @@
         "count": 5
       },
       "high_conviction": false,
-      "scanned_at": "2026-12-28T22:21:55.080312+00:00"
+      "scanned_at": "2026-12-29T04:20:52.433078+00:00"
     },
     {
       "ticker": "DPZ",
@@ -679,22 +683,22 @@
       "score": 11,
       "rr_ratio": 5.0,
       "entry": 380.399994,
-      "stop_loss": 363.010072,
-      "target1": 415.1798,
-      "target2": 441.2647,
-      "target3": 467.3496,
+      "stop_loss": 363.010185,
+      "target1": 415.1796,
+      "target2": 441.2643,
+      "target3": 467.349,
       "gap_fill": null,
-      "risk_per_unit": 17.389922,
-      "atr": 8.694961,
-      "vwap": 366.4280034054472,
+      "risk_per_unit": 17.389808,
+      "atr": 8.694904,
+      "vwap": 366.43690558760045,
       "vwap_bias": "above",
       "rsi": 72.23,
       "rsi_divergence": {
         "bullish": false,
         "bearish": false
       },
-      "rvol": 0.75,
-      "vol_ratio": 0.75,
+      "rvol": 0.76,
+      "vol_ratio": 0.76,
       "candle_pct": 0.47,
       "vol_spike": false,
       "bb_squeeze": false,
@@ -743,7 +747,7 @@
         "count": 5
       },
       "high_conviction": false,
-      "scanned_at": "2026-12-28T22:19:15.976808+00:00"
+      "scanned_at": "2026-12-29T04:17:19.008976+00:00"
     },
     {
       "ticker": "CLSK",
@@ -771,15 +775,15 @@
       },
       "risk_per_unit": 0.395599,
       "atr": 0.551995,
-      "vwap": 4.896668353474363,
+      "vwap": 4.897135387881744,
       "vwap_bias": "above",
       "rsi": 48.77,
       "rsi_divergence": {
         "bullish": false,
         "bearish": false
       },
-      "rvol": 0.86,
-      "vol_ratio": 0.86,
+      "rvol": 0.87,
+      "vol_ratio": 0.87,
       "candle_pct": 0.95,
       "vol_spike": false,
       "bb_squeeze": true,
@@ -827,7 +831,7 @@
         "count": 5
       },
       "high_conviction": false,
-      "scanned_at": "2026-12-28T22:21:38.357544+00:00"
+      "scanned_at": "2026-12-29T04:20:30.651568+00:00"
     },
     {
       "ticker": "BSX",
@@ -847,7 +851,7 @@
       "gap_fill": null,
       "risk_per_unit": 0.531285,
       "atr": 1.272815,
-      "vwap": 45.12578917858902,
+      "vwap": 45.125791343413745,
       "vwap_bias": "above",
       "rsi": 63.55,
       "rsi_divergence": {
@@ -903,7 +907,7 @@
         "count": 5
       },
       "high_conviction": false,
-      "scanned_at": "2026-12-28T22:19:38.999512+00:00"
+      "scanned_at": "2026-12-29T04:17:52.587589+00:00"
     }
   ],
   "top_setups": [
@@ -918,14 +922,14 @@
       "score": 13,
       "rr_ratio": 5.0,
       "entry": 204.339996,
-      "stop_loss": 196.98324,
-      "target1": 219.0535,
-      "target2": 230.0886,
-      "target3": 241.1238,
+      "stop_loss": 196.983952,
+      "target1": 219.0521,
+      "target2": 230.0861,
+      "target3": 241.1202,
       "gap_fill": null,
-      "risk_per_unit": 7.356757,
-      "atr": 3.678378,
-      "vwap": 194.76763248070904,
+      "risk_per_unit": 7.356044,
+      "atr": 3.678022,
+      "vwap": 194.76768530975556,
       "vwap_bias": "above",
       "rsi": 73.68,
       "rsi_divergence": {
@@ -982,7 +986,7 @@
         "count": 5
       },
       "high_conviction": true,
-      "scanned_at": "2026-12-28T22:20:57.100958+00:00"
+      "scanned_at": "2026-12-29T04:19:35.348183+00:00"
     },
     {
       "ticker": "VKTX",
@@ -1010,7 +1014,7 @@
       },
       "risk_per_unit": 1.806004,
       "atr": 2.503346,
-      "vwap": 34.828731264966606,
+      "vwap": 34.828601629476516,
       "vwap_bias": "below",
       "rsi": 40.93,
       "rsi_divergence": {
@@ -1064,7 +1068,7 @@
         "count": 5
       },
       "high_conviction": false,
-      "scanned_at": "2026-12-28T22:21:55.080312+00:00"
+      "scanned_at": "2026-12-29T04:20:52.433078+00:00"
     },
     {
       "ticker": "DPZ",
@@ -1077,22 +1081,22 @@
       "score": 11,
       "rr_ratio": 5.0,
       "entry": 380.399994,
-      "stop_loss": 363.010072,
-      "target1": 415.1798,
-      "target2": 441.2647,
-      "target3": 467.3496,
+      "stop_loss": 363.010185,
+      "target1": 415.1796,
+      "target2": 441.2643,
+      "target3": 467.349,
       "gap_fill": null,
-      "risk_per_unit": 17.389922,
-      "atr": 8.694961,
-      "vwap": 366.4280034054472,
+      "risk_per_unit": 17.389808,
+      "atr": 8.694904,
+      "vwap": 366.43690558760045,
       "vwap_bias": "above",
       "rsi": 72.23,
       "rsi_divergence": {
         "bullish": false,
         "bearish": false
       },
-      "rvol": 0.75,
-      "vol_ratio": 0.75,
+      "rvol": 0.76,
+      "vol_ratio": 0.76,
       "candle_pct": 0.47,
       "vol_spike": false,
       "bb_squeeze": false,
@@ -1141,70 +1145,70 @@
         "count": 5
       },
       "high_conviction": false,
-      "scanned_at": "2026-12-28T22:19:15.976808+00:00"
+      "scanned_at": "2026-12-29T04:17:19.008976+00:00"
     },
     {
-      "ticker": "LINK-USD",
+      "ticker": "AAVE-USD",
       "type": "crypto",
       "sector": "\u2014",
       "signal_type": "MOMENTUM \ud83d\udcc8",
       "trade_type": "\u26a1 Crypto Scalp (1H)",
-      "price": 7.436,
-      "direction": "SHORT",
-      "score": 10,
+      "price": 97.199997,
+      "direction": "LONG",
+      "score": 11,
       "rr_ratio": 5.0,
-      "entry": 7.436,
-      "stop_loss": 7.526643,
-      "target1": 7.2547,
-      "target2": 7.1187,
-      "target3": 6.9828,
+      "entry": 97.199997,
+      "stop_loss": 95.200002,
+      "target1": 101.2,
+      "target2": 104.2,
+      "target3": 107.2,
       "gap_fill": null,
-      "risk_per_unit": 0.090643,
-      "atr": 0.060429,
-      "vwap": 7.445973826031317,
-      "vwap_bias": "below",
-      "rsi": 30.09,
+      "risk_per_unit": 1.999995,
+      "atr": 1.33333,
+      "vwap": 95.77259248159454,
+      "vwap_bias": "above",
+      "rsi": 66.04,
       "rsi_divergence": {
         "bullish": false,
         "bearish": false
       },
-      "rvol": 0.11,
-      "vol_ratio": 0.11,
-      "candle_pct": 0.05,
+      "rvol": 0.52,
+      "vol_ratio": 0.52,
+      "candle_pct": 1.08,
       "vol_spike": false,
-      "bb_squeeze": true,
+      "bb_squeeze": false,
       "ema_cross": false,
       "macd_signal": "bull",
       "stochrsi_k": 0.0,
-      "mtf_bias": "bearish",
+      "mtf_bias": "bullish",
       "mtf_confirmed": true,
       "daily_trend": "bearish",
       "funding_rate": null,
-      "btc_trend": "bullish",
+      "btc_trend": "neutral",
       "session": "STANDARD",
       "penalty_notes": [
-        "ADX:36.1"
+        "ADX:33.0"
       ],
       "sr_levels": {},
       "has_earnings": false,
       "green_lights": {
-        "signal": "bearish",
-        "smoothed": 7.5681,
-        "slope": -0.010281,
-        "strength": 0.010281
+        "signal": "bullish",
+        "smoothed": 93.8286,
+        "slope": 0.153125,
+        "strength": 0.153125
       },
       "position": {
-        "units": 5258.2034,
-        "dollar_risk": 95.32,
-        "pos_value": 39100.0,
+        "units": 1150.003,
+        "dollar_risk": 460.0,
+        "pos_value": 22356.06,
         "account": "crypto",
         "leverage": 5,
-        "atr_scale": 1.1,
-        "atr_pct": 0.813
+        "atr_scale": 1.0,
+        "atr_pct": 1.372
       },
       "timeframe": "1h",
       "regime": "trend",
-      "adx": 36.1,
+      "adx": 33.0,
       "news_sentiment": {
         "score": 0,
         "adj": 0,
@@ -1217,70 +1221,70 @@
         "count": 5
       },
       "high_conviction": false,
-      "scanned_at": "2026-12-28T22:22:10.498420+00:00"
+      "scanned_at": "2026-12-29T04:21:18.321833+00:00"
     },
     {
-      "ticker": "BTC-USD",
+      "ticker": "ETH-USD",
       "type": "crypto",
       "sector": "\u2014",
       "signal_type": "MOMENTUM \ud83d\udcc8",
       "trade_type": "\u26a1 Crypto Scalp (1H)",
-      "price": 48537.5,
-      "direction": "SHORT",
+      "price": 1580.609985,
+      "direction": "LONG",
       "score": 9,
       "rr_ratio": 5.0,
-      "entry": 48537.5,
-      "stop_loss": 49016.309384,
-      "target1": 47579.8812,
-      "target2": 46861.6672,
-      "target3": 46143.4531,
+      "entry": 1580.609985,
+      "stop_loss": 1562.55618,
+      "target1": 1616.7176,
+      "target2": 1643.7983,
+      "target3": 1670.879,
       "gap_fill": null,
-      "risk_per_unit": 478.809384,
-      "atr": 319.206256,
-      "vwap": 48547.32281868884,
-      "vwap_bias": "below",
-      "rsi": 45.7,
+      "risk_per_unit": 18.053806,
+      "atr": 12.035871,
+      "vwap": 1568.4341655348167,
+      "vwap_bias": "above",
+      "rsi": 64.46,
       "rsi_divergence": {
         "bullish": false,
         "bearish": false
       },
-      "rvol": 0.3,
-      "vol_ratio": 0.3,
-      "candle_pct": 0.11,
+      "rvol": 1.38,
+      "vol_ratio": 1.38,
+      "candle_pct": 0.04,
       "vol_spike": false,
-      "bb_squeeze": true,
+      "bb_squeeze": false,
       "ema_cross": false,
       "macd_signal": "bull",
       "stochrsi_k": 0.0,
-      "mtf_bias": "bearish",
+      "mtf_bias": "bullish",
       "mtf_confirmed": true,
       "daily_trend": "bearish",
       "funding_rate": null,
-      "btc_trend": "bullish",
+      "btc_trend": "neutral",
       "session": "STANDARD",
       "penalty_notes": [
-        "ADX:21.7"
+        "ADX:28.5"
       ],
       "sr_levels": {},
       "has_earnings": false,
       "green_lights": {
-        "signal": "bearish",
-        "smoothed": 48730.7549,
-        "slope": -21.243987,
-        "strength": 21.243987
+        "signal": "bullish",
+        "smoothed": 1558.2976,
+        "slope": 0.784072,
+        "strength": 0.784072
       },
       "position": {
-        "units": 0.8056,
-        "dollar_risk": 77.14,
+        "units": 24.7373,
+        "dollar_risk": 89.32,
         "pos_value": 39100.0,
         "account": "crypto",
         "leverage": 5,
         "atr_scale": 1.1,
-        "atr_pct": 0.658
+        "atr_pct": 0.761
       },
       "timeframe": "1h",
-      "regime": "transition",
-      "adx": 21.7,
+      "regime": "trend",
+      "adx": 28.5,
       "news_sentiment": {
         "score": 0,
         "adj": 0,
@@ -1293,7 +1297,7 @@
         "count": 5
       },
       "high_conviction": false,
-      "scanned_at": "2026-12-28T22:22:02.379669+00:00"
+      "scanned_at": "2026-12-29T04:21:02.997303+00:00"
     }
   ],
   "all_signals": [
@@ -1308,14 +1312,14 @@
       "score": 13,
       "rr_ratio": 5.0,
       "entry": 204.339996,
-      "stop_loss": 196.98324,
-      "target1": 219.0535,
-      "target2": 230.0886,
-      "target3": 241.1238,
+      "stop_loss": 196.983952,
+      "target1": 219.0521,
+      "target2": 230.0861,
+      "target3": 241.1202,
       "gap_fill": null,
-      "risk_per_unit": 7.356757,
-      "atr": 3.678378,
-      "vwap": 194.76763248070904,
+      "risk_per_unit": 7.356044,
+      "atr": 3.678022,
+      "vwap": 194.76768530975556,
       "vwap_bias": "above",
       "rsi": 73.68,
       "rsi_divergence": {
@@ -1372,7 +1376,7 @@
         "count": 5
       },
       "high_conviction": true,
-      "scanned_at": "2026-12-28T22:20:57.100958+00:00"
+      "scanned_at": "2026-12-29T04:19:35.348183+00:00"
     },
     {
       "ticker": "VKTX",
@@ -1400,7 +1404,7 @@
       },
       "risk_per_unit": 1.806004,
       "atr": 2.503346,
-      "vwap": 34.828731264966606,
+      "vwap": 34.828601629476516,
       "vwap_bias": "below",
       "rsi": 40.93,
       "rsi_divergence": {
@@ -1454,7 +1458,7 @@
         "count": 5
       },
       "high_conviction": false,
-      "scanned_at": "2026-12-28T22:21:55.080312+00:00"
+      "scanned_at": "2026-12-29T04:20:52.433078+00:00"
     },
     {
       "ticker": "DPZ",
@@ -1467,22 +1471,22 @@
       "score": 11,
       "rr_ratio": 5.0,
       "entry": 380.399994,
-      "stop_loss": 363.010072,
-      "target1": 415.1798,
-      "target2": 441.2647,
-      "target3": 467.3496,
+      "stop_loss": 363.010185,
+      "target1": 415.1796,
+      "target2": 441.2643,
+      "target3": 467.349,
       "gap_fill": null,
-      "risk_per_unit": 17.389922,
-      "atr": 8.694961,
-      "vwap": 366.4280034054472,
+      "risk_per_unit": 17.389808,
+      "atr": 8.694904,
+      "vwap": 366.43690558760045,
       "vwap_bias": "above",
       "rsi": 72.23,
       "rsi_divergence": {
         "bullish": false,
         "bearish": false
       },
-      "rvol": 0.75,
-      "vol_ratio": 0.75,
+      "rvol": 0.76,
+      "vol_ratio": 0.76,
       "candle_pct": 0.47,
       "vol_spike": false,
       "bb_squeeze": false,
@@ -1531,70 +1535,70 @@
         "count": 5
       },
       "high_conviction": false,
-      "scanned_at": "2026-12-28T22:19:15.976808+00:00"
+      "scanned_at": "2026-12-29T04:17:19.008976+00:00"
     },
     {
-      "ticker": "LINK-USD",
+      "ticker": "AAVE-USD",
       "type": "crypto",
       "sector": "\u2014",
       "signal_type": "MOMENTUM \ud83d\udcc8",
       "trade_type": "\u26a1 Crypto Scalp (1H)",
-      "price": 7.436,
-      "direction": "SHORT",
-      "score": 10,
+      "price": 97.199997,
+      "direction": "LONG",
+      "score": 11,
       "rr_ratio": 5.0,
-      "entry": 7.436,
-      "stop_loss": 7.526643,
-      "target1": 7.2547,
-      "target2": 7.1187,
-      "target3": 6.9828,
+      "entry": 97.199997,
+      "stop_loss": 95.200002,
+      "target1": 101.2,
+      "target2": 104.2,
+      "target3": 107.2,
       "gap_fill": null,
-      "risk_per_unit": 0.090643,
-      "atr": 0.060429,
-      "vwap": 7.445973826031317,
-      "vwap_bias": "below",
-      "rsi": 30.09,
+      "risk_per_unit": 1.999995,
+      "atr": 1.33333,
+      "vwap": 95.77259248159454,
+      "vwap_bias": "above",
+      "rsi": 66.04,
       "rsi_divergence": {
         "bullish": false,
         "bearish": false
       },
-      "rvol": 0.11,
-      "vol_ratio": 0.11,
-      "candle_pct": 0.05,
+      "rvol": 0.52,
+      "vol_ratio": 0.52,
+      "candle_pct": 1.08,
       "vol_spike": false,
-      "bb_squeeze": true,
+      "bb_squeeze": false,
       "ema_cross": false,
       "macd_signal": "bull",
       "stochrsi_k": 0.0,
-      "mtf_bias": "bearish",
+      "mtf_bias": "bullish",
       "mtf_confirmed": true,
       "daily_trend": "bearish",
       "funding_rate": null,
-      "btc_trend": "bullish",
+      "btc_trend": "neutral",
       "session": "STANDARD",
       "penalty_notes": [
-        "ADX:36.1"
+        "ADX:33.0"
       ],
       "sr_levels": {},
       "has_earnings": false,
       "green_lights": {
-        "signal": "bearish",
-        "smoothed": 7.5681,
-        "slope": -0.010281,
-        "strength": 0.010281
+        "signal": "bullish",
+        "smoothed": 93.8286,
+        "slope": 0.153125,
+        "strength": 0.153125
       },
       "position": {
-        "units": 5258.2034,
-        "dollar_risk": 95.32,
-        "pos_value": 39100.0,
+        "units": 1150.003,
+        "dollar_risk": 460.0,
+        "pos_value": 22356.06,
         "account": "crypto",
         "leverage": 5,
-        "atr_scale": 1.1,
-        "atr_pct": 0.813
+        "atr_scale": 1.0,
+        "atr_pct": 1.372
       },
       "timeframe": "1h",
       "regime": "trend",
-      "adx": 36.1,
+      "adx": 33.0,
       "news_sentiment": {
         "score": 0,
         "adj": 0,
@@ -1607,83 +1611,7 @@
         "count": 5
       },
       "high_conviction": false,
-      "scanned_at": "2026-12-28T22:22:10.498420+00:00"
-    },
-    {
-      "ticker": "BTC-USD",
-      "type": "crypto",
-      "sector": "\u2014",
-      "signal_type": "MOMENTUM \ud83d\udcc8",
-      "trade_type": "\u26a1 Crypto Scalp (1H)",
-      "price": 48537.5,
-      "direction": "SHORT",
-      "score": 9,
-      "rr_ratio": 5.0,
-      "entry": 48537.5,
-      "stop_loss": 49016.309384,
-      "target1": 47579.8812,
-      "target2": 46861.6672,
-      "target3": 46143.4531,
-      "gap_fill": null,
-      "risk_per_unit": 478.809384,
-      "atr": 319.206256,
-      "vwap": 48547.32281868884,
-      "vwap_bias": "below",
-      "rsi": 45.7,
-      "rsi_divergence": {
-        "bullish": false,
-        "bearish": false
-      },
-      "rvol": 0.3,
-      "vol_ratio": 0.3,
-      "candle_pct": 0.11,
-      "vol_spike": false,
-      "bb_squeeze": true,
-      "ema_cross": false,
-      "macd_signal": "bull",
-      "stochrsi_k": 0.0,
-      "mtf_bias": "bearish",
-      "mtf_confirmed": true,
-      "daily_trend": "bearish",
-      "funding_rate": null,
-      "btc_trend": "bullish",
-      "session": "STANDARD",
-      "penalty_notes": [
-        "ADX:21.7"
-      ],
-      "sr_levels": {},
-      "has_earnings": false,
-      "green_lights": {
-        "signal": "bearish",
-        "smoothed": 48730.7549,
-        "slope": -21.243987,
-        "strength": 21.243987
-      },
-      "position": {
-        "units": 0.8056,
-        "dollar_risk": 77.14,
-        "pos_value": 39100.0,
-        "account": "crypto",
-        "leverage": 5,
-        "atr_scale": 1.1,
-        "atr_pct": 0.658
-      },
-      "timeframe": "1h",
-      "regime": "transition",
-      "adx": 21.7,
-      "news_sentiment": {
-        "score": 0,
-        "adj": 0,
-        "label": "neutral",
-        "headlines": [
-          "",
-          "",
-          ""
-        ],
-        "count": 5
-      },
-      "high_conviction": false,
-      "scanned_at": "2026-12-28T22:22:02.379669+00:00"
+      "scanned_at": "2026-12-29T04:21:18.321833+00:00"
     },
     {
       "ticker": "ETH-USD",
@@ -1691,62 +1619,62 @@
       "sector": "\u2014",
       "signal_type": "MOMENTUM \ud83d\udcc8",
       "trade_type": "\u26a1 Crypto Scalp (1H)",
-      "price": 1555.26001,
-      "direction": "SHORT",
+      "price": 1580.609985,
+      "direction": "LONG",
       "score": 9,
       "rr_ratio": 5.0,
-      "entry": 1555.26001,
-      "stop_loss": 1571.906899,
-      "target1": 1521.9662,
-      "target2": 1496.9959,
-      "target3": 1472.0256,
+      "entry": 1580.609985,
+      "stop_loss": 1562.55618,
+      "target1": 1616.7176,
+      "target2": 1643.7983,
+      "target3": 1670.879,
       "gap_fill": null,
-      "risk_per_unit": 16.646889,
-      "atr": 11.097926,
-      "vwap": 1549.3048629356856,
+      "risk_per_unit": 18.053806,
+      "atr": 12.035871,
+      "vwap": 1568.4341655348167,
       "vwap_bias": "above",
-      "rsi": 51.62,
+      "rsi": 64.46,
       "rsi_divergence": {
         "bullish": false,
         "bearish": false
       },
-      "rvol": 0.64,
-      "vol_ratio": 0.64,
-      "candle_pct": 0.12,
+      "rvol": 1.38,
+      "vol_ratio": 1.38,
+      "candle_pct": 0.04,
       "vol_spike": false,
-      "bb_squeeze": true,
+      "bb_squeeze": false,
       "ema_cross": false,
       "macd_signal": "bull",
       "stochrsi_k": 0.0,
-      "mtf_bias": "bearish",
+      "mtf_bias": "bullish",
       "mtf_confirmed": true,
       "daily_trend": "bearish",
       "funding_rate": null,
-      "btc_trend": "bullish",
+      "btc_trend": "neutral",
       "session": "STANDARD",
       "penalty_notes": [
-        "ADX:27.3"
+        "ADX:28.5"
       ],
       "sr_levels": {},
       "has_earnings": false,
       "green_lights": {
-        "signal": "bearish",
-        "smoothed": 1555.6812,
-        "slope": -0.546694,
-        "strength": 0.546694
+        "signal": "bullish",
+        "smoothed": 1558.2976,
+        "slope": 0.784072,
+        "strength": 0.784072
       },
       "position": {
-        "units": 25.1405,
-        "dollar_risk": 83.7,
+        "units": 24.7373,
+        "dollar_risk": 89.32,
         "pos_value": 39100.0,
         "account": "crypto",
         "leverage": 5,
         "atr_scale": 1.1,
-        "atr_pct": 0.714
+        "atr_pct": 0.761
       },
       "timeframe": "1h",
       "regime": "trend",
-      "adx": 27.3,
+      "adx": 28.5,
       "news_sentiment": {
         "score": 0,
         "adj": 0,
@@ -1759,7 +1687,83 @@
         "count": 5
       },
       "high_conviction": false,
-      "scanned_at": "2026-12-28T22:22:03.394652+00:00"
+      "scanned_at": "2026-12-29T04:21:02.997303+00:00"
+    },
+    {
+      "ticker": "UNI7083-USD",
+      "type": "crypto",
+      "sector": "\u2014",
+      "signal_type": "MOMENTUM \ud83d\udcc8",
+      "trade_type": "\u26a1 Crypto Scalp (1H)",
+      "price": 4.7905,
+      "direction": "LONG",
+      "score": 9,
+      "rr_ratio": 5.0,
+      "entry": 4.7905,
+      "stop_loss": 4.680928,
+      "target1": 5.0096,
+      "target2": 5.174,
+      "target3": 5.3384,
+      "gap_fill": null,
+      "risk_per_unit": 0.109573,
+      "atr": 0.073048,
+      "vwap": 4.685077779090643,
+      "vwap_bias": "above",
+      "rsi": 71.26,
+      "rsi_divergence": {
+        "bullish": false,
+        "bearish": false
+      },
+      "rvol": 0.96,
+      "vol_ratio": 0.96,
+      "candle_pct": 0.74,
+      "vol_spike": false,
+      "bb_squeeze": false,
+      "ema_cross": false,
+      "macd_signal": "bull",
+      "stochrsi_k": 0.0,
+      "mtf_bias": "bullish",
+      "mtf_confirmed": true,
+      "daily_trend": "bearish",
+      "funding_rate": null,
+      "btc_trend": "neutral",
+      "session": "STANDARD",
+      "penalty_notes": [
+        "ADX:30.4"
+      ],
+      "sr_levels": {},
+      "has_earnings": false,
+      "green_lights": {
+        "signal": "bullish",
+        "smoothed": 4.5306,
+        "slope": 0.011533,
+        "strength": 0.011533
+      },
+      "position": {
+        "units": 20990.6442,
+        "dollar_risk": 460.0,
+        "pos_value": 20111.14,
+        "account": "crypto",
+        "leverage": 5,
+        "atr_scale": 1.0,
+        "atr_pct": 1.525
+      },
+      "timeframe": "1h",
+      "regime": "trend",
+      "adx": 30.4,
+      "news_sentiment": {
+        "score": 0,
+        "adj": 0,
+        "label": "neutral",
+        "headlines": [
+          "",
+          "",
+          ""
+        ],
+        "count": 5
+      },
+      "high_conviction": false,
+      "scanned_at": "2026-12-29T04:21:17.009369+00:00"
     },
     {
       "ticker": "CLSK",
@@ -1787,15 +1791,15 @@
       },
       "risk_per_unit": 0.395599,
       "atr": 0.551995,
-      "vwap": 4.896668353474363,
+      "vwap": 4.897135387881744,
       "vwap_bias": "above",
       "rsi": 48.77,
       "rsi_divergence": {
         "bullish": false,
         "bearish": false
       },
-      "rvol": 0.86,
-      "vol_ratio": 0.86,
+      "rvol": 0.87,
+      "vol_ratio": 0.87,
       "candle_pct": 0.95,
       "vol_spike": false,
       "bb_squeeze": true,
@@ -1843,7 +1847,7 @@
         "count": 5
       },
       "high_conviction": false,
-      "scanned_at": "2026-12-28T22:21:38.357544+00:00"
+      "scanned_at": "2026-12-29T04:20:30.651568+00:00"
     },
     {
       "ticker": "BSX",
@@ -1863,7 +1867,7 @@
       "gap_fill": null,
       "risk_per_unit": 0.531285,
       "atr": 1.272815,
-      "vwap": 45.12578917858902,
+      "vwap": 45.125791343413745,
       "vwap_bias": "above",
       "rsi": 63.55,
       "rsi_divergence": {
@@ -1919,83 +1923,7 @@
         "count": 5
       },
       "high_conviction": false,
-      "scanned_at": "2026-12-28T22:19:38.999512+00:00"
-    },
-    {
-      "ticker": "SOL-USD",
-      "type": "crypto",
-      "sector": "\u2014",
-      "signal_type": "MOMENTUM \ud83d\udcc8",
-      "trade_type": "\u26a1 Crypto Scalp (1H)",
-      "price": 59.240002,
-      "direction": "SHORT",
-      "score": 8,
-      "rr_ratio": 5.0,
-      "entry": 59.240002,
-      "stop_loss": 59.912257,
-      "target1": 57.8955,
-      "target2": 56.8871,
-      "target3": 55.8787,
-      "gap_fill": null,
-      "risk_per_unit": 0.672255,
-      "atr": 0.44817,
-      "vwap": 59.03793371666081,
-      "vwap_bias": "above",
-      "rsi": 49.82,
-      "rsi_divergence": {
-        "bullish": false,
-        "bearish": false
-      },
-      "rvol": 0.05,
-      "vol_ratio": 0.05,
-      "candle_pct": 0.14,
-      "vol_spike": false,
-      "bb_squeeze": true,
-      "ema_cross": false,
-      "macd_signal": "bull",
-      "stochrsi_k": 0.0,
-      "mtf_bias": "bearish",
-      "mtf_confirmed": true,
-      "daily_trend": "bearish",
-      "funding_rate": null,
-      "btc_trend": "bullish",
-      "session": "STANDARD",
-      "penalty_notes": [
-        "ADX:22.0"
-      ],
-      "sr_levels": {},
-      "has_earnings": false,
-      "green_lights": {
-        "signal": "bearish",
-        "smoothed": 59.3007,
-        "slope": -0.017563,
-        "strength": 0.017563
-      },
-      "position": {
-        "units": 660.027,
-        "dollar_risk": 88.74,
-        "pos_value": 39100.0,
-        "account": "crypto",
-        "leverage": 5,
-        "atr_scale": 1.1,
-        "atr_pct": 0.757
-      },
-      "timeframe": "1h",
-      "regime": "transition",
-      "adx": 22.0,
-      "news_sentiment": {
-        "score": 0,
-        "adj": 0,
-        "label": "neutral",
-        "headlines": [
-          "",
-          "",
-          ""
-        ],
-        "count": 5
-      },
-      "high_conviction": false,
-      "scanned_at": "2026-12-28T22:22:04.358213+00:00"
+      "scanned_at": "2026-12-29T04:17:52.587589+00:00"
     },
     {
       "ticker": "ALKS",
@@ -2008,7 +1936,7 @@
       "score": 8,
       "rr_ratio": 3.49,
       "entry": 66.839996,
-      "stop_loss": 70.691821,
+      "stop_loss": 70.691714,
       "target1": 57.32,
       "target2": 55.355,
       "target3": 53.39,
@@ -2021,17 +1949,17 @@
         "stop_ref": 69.94000244140625,
         "days_ago": 7
       },
-      "risk_per_unit": 3.851825,
-      "atr": 2.506063,
-      "vwap": 62.44884426048954,
+      "risk_per_unit": 3.851718,
+      "atr": 2.505706,
+      "vwap": 62.45978660036967,
       "vwap_bias": "above",
       "rsi": 72.32,
       "rsi_divergence": {
         "bullish": false,
         "bearish": false
       },
-      "rvol": 0.31,
-      "vol_ratio": 0.31,
+      "rvol": 0.35,
+      "vol_ratio": 0.35,
       "candle_pct": 0.16,
       "vol_spike": false,
       "bb_squeeze": false,
@@ -2056,9 +1984,9 @@
         "strength": 0.710277
       },
       "position": {
-        "units": 3.6346,
+        "units": 3.6347,
         "dollar_risk": 14.0,
-        "pos_value": 242.94,
+        "pos_value": 242.95,
         "account": "stocks",
         "leverage": 1,
         "atr_scale": 0.7,
@@ -2079,7 +2007,7 @@
         "count": 5
       },
       "high_conviction": false,
-      "scanned_at": "2026-12-28T22:21:48.194480+00:00"
+      "scanned_at": "2026-12-29T04:20:43.759177+00:00"
     },
     {
       "ticker": "MAA",
@@ -2099,15 +2027,15 @@
       "gap_fill": null,
       "risk_per_unit": 0.000681,
       "atr": 2.044806,
-      "vwap": 117.50748221918954,
+      "vwap": 117.57433416056148,
       "vwap_bias": "above",
       "rsi": 67.18,
       "rsi_divergence": {
         "bullish": false,
         "bearish": false
       },
-      "rvol": 0.45,
-      "vol_ratio": 0.45,
+      "rvol": 0.56,
+      "vol_ratio": 0.56,
       "candle_pct": 0.33,
       "vol_spike": false,
       "bb_squeeze": false,
@@ -2156,7 +2084,7 @@
         "count": 5
       },
       "high_conviction": false,
-      "scanned_at": "2026-12-28T22:21:03.038334+00:00"
+      "scanned_at": "2026-12-29T04:19:42.483143+00:00"
     },
     {
       "ticker": "XLRE",
@@ -2167,24 +2095,24 @@
       "price": 45.18,
       "direction": "SHORT",
       "score": 7,
-      "rr_ratio": 460.01,
+      "rr_ratio": 465.51,
       "entry": 45.18,
-      "stop_loss": 45.174583,
+      "stop_loss": 45.174647,
       "target1": 43.7419,
       "target2": 43.1088,
       "target3": 42.688,
       "gap_fill": null,
-      "risk_per_unit": 0.005417,
-      "atr": 0.554896,
-      "vwap": 43.72465573552026,
+      "risk_per_unit": 0.005353,
+      "atr": 0.55511,
+      "vwap": 43.725421912554474,
       "vwap_bias": "above",
       "rsi": 70.16,
       "rsi_divergence": {
         "bullish": false,
         "bearish": false
       },
-      "rvol": 0.56,
-      "vol_ratio": 0.56,
+      "rvol": 0.57,
+      "vol_ratio": 0.57,
       "candle_pct": 0.02,
       "vol_spike": false,
       "bb_squeeze": false,
@@ -2216,7 +2144,7 @@
         "account": "stocks",
         "leverage": 1,
         "atr_scale": 1.0,
-        "atr_pct": 1.228
+        "atr_pct": 1.229
       },
       "timeframe": "1d",
       "regime": "chop",
@@ -2233,7 +2161,7 @@
         "count": 5
       },
       "high_conviction": false,
-      "scanned_at": "2026-12-28T22:21:27.005787+00:00"
+      "scanned_at": "2026-12-29T04:20:13.763873+00:00"
     },
     {
       "ticker": "CPT",
@@ -2253,7 +2181,7 @@
       "gap_fill": null,
       "risk_per_unit": 0.300478,
       "atr": 1.689951,
-      "vwap": 97.18940929001427,
+      "vwap": 97.1894137189876,
       "vwap_bias": "above",
       "rsi": 67.78,
       "rsi_divergence": {
@@ -2310,7 +2238,7 @@
         "count": 5
       },
       "high_conviction": false,
-      "scanned_at": "2026-12-28T22:21:08.589988+00:00"
+      "scanned_at": "2026-12-29T04:19:49.295023+00:00"
     },
     {
       "ticker": "KMX",
@@ -2323,7 +2251,7 @@
       "score": 7,
       "rr_ratio": 9.12,
       "entry": 61.009998,
-      "stop_loss": 62.281031,
+      "stop_loss": 62.281245,
       "target1": 51.21,
       "target2": 50.315,
       "target3": 49.42,
@@ -2336,17 +2264,17 @@
         "stop_ref": 61.560001373291016,
         "days_ago": 6
       },
-      "risk_per_unit": 1.271033,
-      "atr": 2.403432,
-      "vwap": 54.79988950264759,
+      "risk_per_unit": 1.271247,
+      "atr": 2.404146,
+      "vwap": 54.81240760501854,
       "vwap_bias": "above",
       "rsi": 67.81,
       "rsi_divergence": {
         "bullish": false,
         "bearish": false
       },
-      "rvol": 0.51,
-      "vol_ratio": 0.51,
+      "rvol": 0.54,
+      "vol_ratio": 0.54,
       "candle_pct": 0.68,
       "vol_spike": false,
       "bb_squeeze": false,
@@ -2378,7 +2306,7 @@
         "account": "stocks",
         "leverage": 1,
         "atr_scale": 0.7,
-        "atr_pct": 3.939
+        "atr_pct": 3.941
       },
       "timeframe": "1d",
       "regime": "transition",
@@ -2395,83 +2323,7 @@
         "count": 5
       },
       "high_conviction": false,
-      "scanned_at": "2026-12-28T22:19:10.058038+00:00"
-    },
-    {
-      "ticker": "XRP-USD",
-      "type": "crypto",
-      "sector": "\u2014",
-      "signal_type": "MOMENTUM \ud83d\udcc8",
-      "trade_type": "\u26a1 Crypto Scalp (1H)",
-      "price": 0.7655,
-      "direction": "SHORT",
-      "score": 7,
-      "rr_ratio": 5.0,
-      "entry": 0.7655,
-      "stop_loss": 0.77354,
-      "target1": 0.7494,
-      "target2": 0.7374,
-      "target3": 0.7253,
-      "gap_fill": null,
-      "risk_per_unit": 0.00804,
-      "atr": 0.00536,
-      "vwap": 0.7627029225917746,
-      "vwap_bias": "above",
-      "rsi": 35.52,
-      "rsi_divergence": {
-        "bullish": false,
-        "bearish": false
-      },
-      "rvol": 0.08,
-      "vol_ratio": 0.08,
-      "candle_pct": 0.14,
-      "vol_spike": false,
-      "bb_squeeze": true,
-      "ema_cross": false,
-      "macd_signal": "bull",
-      "stochrsi_k": 0.0,
-      "mtf_bias": "bearish",
-      "mtf_confirmed": true,
-      "daily_trend": "bearish",
-      "funding_rate": null,
-      "btc_trend": "bullish",
-      "session": "STANDARD",
-      "penalty_notes": [
-        "ADX:51.7"
-      ],
-      "sr_levels": {},
-      "has_earnings": false,
-      "green_lights": {
-        "signal": "bearish",
-        "smoothed": 0.7757,
-        "slope": -0.000912,
-        "strength": 0.000912
-      },
-      "position": {
-        "units": 51077.7264,
-        "dollar_risk": 82.13,
-        "pos_value": 39100.0,
-        "account": "crypto",
-        "leverage": 5,
-        "atr_scale": 1.1,
-        "atr_pct": 0.7
-      },
-      "timeframe": "1h",
-      "regime": "trend",
-      "adx": 51.7,
-      "news_sentiment": {
-        "score": 0,
-        "adj": 0,
-        "label": "neutral",
-        "headlines": [
-          "",
-          "",
-          ""
-        ],
-        "count": 5
-      },
-      "high_conviction": false,
-      "scanned_at": "2026-12-28T22:22:06.301248+00:00"
+      "scanned_at": "2026-12-29T04:17:10.124313+00:00"
     },
     {
       "ticker": "DRI",
@@ -2484,7 +2336,7 @@
       "score": 7,
       "rr_ratio": 2.26,
       "entry": 245.979996,
-      "stop_loss": 252.388,
+      "stop_loss": 252.390249,
       "target1": 239.155,
       "target2": 235.3325,
       "target3": 231.51,
@@ -2497,9 +2349,9 @@
         "stop_ref": 250.52999877929688,
         "days_ago": 5
       },
-      "risk_per_unit": 6.408004,
-      "atr": 6.193336,
-      "vwap": 238.09063946130954,
+      "risk_per_unit": 6.410254,
+      "atr": 6.200836,
+      "vwap": 238.0922181548084,
       "vwap_bias": "above",
       "rsi": 62.36,
       "rsi_divergence": {
@@ -2539,7 +2391,7 @@
         "account": "stocks",
         "leverage": 1,
         "atr_scale": 0.85,
-        "atr_pct": 2.518
+        "atr_pct": 2.521
       },
       "timeframe": "1d",
       "regime": "transition",
@@ -2556,7 +2408,161 @@
         "count": 5
       },
       "high_conviction": false,
-      "scanned_at": "2026-12-28T22:19:14.551165+00:00"
+      "scanned_at": "2026-12-29T04:17:16.743333+00:00"
+    },
+    {
+      "ticker": "BNB-USD",
+      "type": "crypto",
+      "sector": "\u2014",
+      "signal_type": "MOMENTUM \ud83d\udcc8",
+      "trade_type": "\u26a1 Crypto Scalp (1H)",
+      "price": 463.929993,
+      "direction": "LONG",
+      "score": 6,
+      "rr_ratio": 5.0,
+      "entry": 463.929993,
+      "stop_loss": 459.953449,
+      "target1": 471.8831,
+      "target2": 477.8479,
+      "target3": 483.8127,
+      "gap_fill": null,
+      "risk_per_unit": 3.976544,
+      "atr": 2.651029,
+      "vwap": 460.4695442982994,
+      "vwap_bias": "above",
+      "rsi": 61.65,
+      "rsi_divergence": {
+        "bullish": false,
+        "bearish": false
+      },
+      "rvol": 0.64,
+      "vol_ratio": 0.64,
+      "candle_pct": 0.13,
+      "vol_spike": false,
+      "bb_squeeze": true,
+      "ema_cross": false,
+      "macd_signal": "bull",
+      "stochrsi_k": 0.0,
+      "mtf_bias": "bearish",
+      "mtf_confirmed": false,
+      "daily_trend": "bearish",
+      "funding_rate": null,
+      "btc_trend": "neutral",
+      "session": "STANDARD",
+      "penalty_notes": [
+        "ADX:23.2",
+        "CounterTrend(bearish) -3"
+      ],
+      "sr_levels": {},
+      "has_earnings": false,
+      "green_lights": {
+        "signal": "bullish",
+        "smoothed": 460.439,
+        "slope": 0.095458,
+        "strength": 0.095458
+      },
+      "position": {
+        "units": 84.28,
+        "dollar_risk": 67.03,
+        "pos_value": 39100.0,
+        "account": "crypto",
+        "leverage": 5,
+        "atr_scale": 1.1,
+        "atr_pct": 0.571
+      },
+      "timeframe": "1h",
+      "regime": "transition",
+      "adx": 23.2,
+      "news_sentiment": {
+        "score": 0,
+        "adj": 0,
+        "label": "neutral",
+        "headlines": [
+          "",
+          "",
+          ""
+        ],
+        "count": 5
+      },
+      "high_conviction": false,
+      "scanned_at": "2026-12-29T04:21:06.008890+00:00"
+    },
+    {
+      "ticker": "LINK-USD",
+      "type": "crypto",
+      "sector": "\u2014",
+      "signal_type": "MOMENTUM \ud83d\udcc8",
+      "trade_type": "\u26a1 Crypto Scalp (1H)",
+      "price": 7.72,
+      "direction": "LONG",
+      "score": 6,
+      "rr_ratio": 5.0,
+      "entry": 7.72,
+      "stop_loss": 7.603947,
+      "target1": 7.9521,
+      "target2": 8.1262,
+      "target3": 8.3003,
+      "gap_fill": null,
+      "risk_per_unit": 0.116053,
+      "atr": 0.077369,
+      "vwap": 7.557437528626622,
+      "vwap_bias": "above",
+      "rsi": 65.62,
+      "rsi_divergence": {
+        "bullish": false,
+        "bearish": false
+      },
+      "rvol": 1.36,
+      "vol_ratio": 1.36,
+      "candle_pct": 0.0,
+      "vol_spike": false,
+      "bb_squeeze": false,
+      "ema_cross": false,
+      "macd_signal": "bull",
+      "stochrsi_k": 0.0,
+      "mtf_bias": "bearish",
+      "mtf_confirmed": false,
+      "daily_trend": "bearish",
+      "funding_rate": null,
+      "btc_trend": "neutral",
+      "session": "STANDARD",
+      "penalty_notes": [
+        "ADX:31.7",
+        "CounterTrend(bearish) -3"
+      ],
+      "sr_levels": {},
+      "has_earnings": false,
+      "green_lights": {
+        "signal": "bullish",
+        "smoothed": 7.5604,
+        "slope": 0.004112,
+        "strength": 0.004112
+      },
+      "position": {
+        "units": 19818.5504,
+        "dollar_risk": 460.0,
+        "pos_value": 30599.84,
+        "account": "crypto",
+        "leverage": 5,
+        "atr_scale": 1.0,
+        "atr_pct": 1.002
+      },
+      "timeframe": "1h",
+      "regime": "trend",
+      "adx": 31.7,
+      "news_sentiment": {
+        "score": 0,
+        "adj": 0,
+        "label": "neutral",
+        "headlines": [
+          "",
+          "",
+          ""
+        ],
+        "count": 5
+      },
+      "high_conviction": false,
+      "scanned_at": "2026-12-29T04:21:12.107284+00:00"
     },
     {
       "ticker": "LEN",
@@ -2569,7 +2575,7 @@
       "score": 6,
       "rr_ratio": 1.68,
       "entry": 63.959999,
-      "stop_loss": 60.415125,
+      "stop_loss": 60.415232,
       "target1": 67.295,
       "target2": 68.6125,
       "target3": 69.93,
@@ -2582,9 +2588,9 @@
         "stop_ref": 61.2599983215332,
         "days_ago": 6
       },
-      "risk_per_unit": 3.544874,
-      "atr": 2.816246,
-      "vwap": 68.16946682655215,
+      "risk_per_unit": 3.544767,
+      "atr": 2.815889,
+      "vwap": 68.16903871559037,
       "vwap_bias": "below",
       "rsi": 27.72,
       "rsi_divergence": {
@@ -2618,9 +2624,9 @@
         "strength": 0.703482
       },
       "position": {
-        "units": 3.9494,
+        "units": 3.9495,
         "dollar_risk": 14.0,
-        "pos_value": 252.6,
+        "pos_value": 252.61,
         "account": "stocks",
         "leverage": 1,
         "atr_scale": 0.7,
@@ -2641,38 +2647,38 @@
         "count": 5
       },
       "high_conviction": false,
-      "scanned_at": "2026-12-28T22:19:01.055443+00:00"
+      "scanned_at": "2026-12-29T04:16:58.872456+00:00"
     },
     {
-      "ticker": "BNB-USD",
+      "ticker": "SOL-USD",
       "type": "crypto",
       "sector": "\u2014",
       "signal_type": "MOMENTUM \ud83d\udcc8",
       "trade_type": "\u26a1 Crypto Scalp (1H)",
-      "price": 459.649994,
+      "price": 60.110001,
       "direction": "LONG",
       "score": 5,
       "rr_ratio": 5.0,
-      "entry": 459.649994,
-      "stop_loss": 457.174566,
-      "target1": 464.6009,
-      "target2": 468.314,
-      "target3": 472.0271,
+      "entry": 60.110001,
+      "stop_loss": 59.401155,
+      "target1": 61.5277,
+      "target2": 62.591,
+      "target3": 63.6542,
       "gap_fill": null,
-      "risk_per_unit": 2.475428,
-      "atr": 2.553096,
-      "vwap": 458.1377296833873,
+      "risk_per_unit": 0.708845,
+      "atr": 0.472564,
+      "vwap": 59.48885553309392,
       "vwap_bias": "above",
-      "rsi": 48.98,
+      "rsi": 61.25,
       "rsi_divergence": {
         "bullish": false,
         "bearish": false
       },
-      "rvol": 0.06,
-      "vol_ratio": 0.06,
-      "candle_pct": 0.06,
+      "rvol": 0.16,
+      "vol_ratio": 0.16,
+      "candle_pct": 0.18,
       "vol_spike": false,
-      "bb_squeeze": true,
+      "bb_squeeze": false,
       "ema_cross": false,
       "macd_signal": "bull",
       "stochrsi_k": 0.0,
@@ -2680,32 +2686,32 @@
       "mtf_confirmed": false,
       "daily_trend": "bearish",
       "funding_rate": null,
-      "btc_trend": "bullish",
+      "btc_trend": "neutral",
       "session": "STANDARD",
       "penalty_notes": [
-        "ADX:27.1",
+        "ADX:23.6",
         "CounterTrend(bearish) -3"
       ],
       "sr_levels": {},
       "has_earnings": false,
       "green_lights": {
-        "signal": "bearish",
-        "smoothed": 460.3823,
-        "slope": -0.150059,
-        "strength": 0.150059
+        "signal": "bullish",
+        "smoothed": 59.4209,
+        "slope": 0.026225,
+        "strength": 0.026225
       },
       "position": {
-        "units": 85.0647,
-        "dollar_risk": 42.11,
+        "units": 650.4741,
+        "dollar_risk": 92.22,
         "pos_value": 39100.0,
         "account": "crypto",
         "leverage": 5,
         "atr_scale": 1.1,
-        "atr_pct": 0.555
+        "atr_pct": 0.786
       },
       "timeframe": "1h",
-      "regime": "trend",
-      "adx": 27.1,
+      "regime": "transition",
+      "adx": 23.6,
       "news_sentiment": {
         "score": 0,
         "adj": 0,
@@ -2718,7 +2724,7 @@
         "count": 5
       },
       "high_conviction": false,
-      "scanned_at": "2026-12-28T22:22:05.335739+00:00"
+      "scanned_at": "2026-12-29T04:21:04.567720+00:00"
     }
   ]
 }
